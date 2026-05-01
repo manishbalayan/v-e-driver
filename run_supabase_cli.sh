@@ -1,0 +1,3 @@
+#!/bin/bash
+export SUPABASE_ACCESS_TOKEN=...
+# We don't have a token.
